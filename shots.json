@@ -1,0 +1,6 @@
+[
+  { "name": "01-hero.jpg", "query": "?shot=hero&seed=7" },
+  { "name": "02-atlas.jpg", "query": "?shot=atlas&seed=7" },
+  { "name": "03-ember-quest.jpg", "query": "?shot=quest&seed=7" },
+  { "name": "04-skywhale-night.jpg", "query": "?shot=night&seed=7" }
+]
