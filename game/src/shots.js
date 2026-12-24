@@ -4,8 +4,8 @@ export function stageShot(name,world){
  if(name==='hero'||name==='start'){
   // Paint a dense living half-world around Port Saffron; parchment beyond.
   for(let x=500;x<1580;x+=80)for(let y=500;y<2500;y+=80)world.paint(x,y,150,((x+y)/80)%5===0?1:0);
-  s.player.x=1500;s.player.y=1500;s.lantern=0;s.day=.3;
-  s.rivals[0].x=1320;s.rivals[0].y=1330;s.rivals[1].x=1280;s.rivals[1].y=1660;s.rivals[2].x=1450;s.rivals[2].y=1750;
+  s.player.x=1560;s.player.y=1520;s.lantern=0;s.day=.70;
+  s.rivals[0].x=1390;s.rivals[0].y=1400;s.rivals[1].x=1330;s.rivals[1].y=1650;s.rivals[2].x=1480;s.rivals[2].y=1720;
   for(let i=0;i<90;i++)world.step(1/30,{x:0,y:0,sprint:false,burst:false});
   return 'title';
  }
